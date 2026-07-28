@@ -1,5 +1,3 @@
-#.Github
-
 # Moving Frontiers
 
 Data and replication files for [Moving Frontiers](https://movingfrontiers.substack.com),
