@@ -6,7 +6,7 @@ Maintained by Philip Schellekens.
 
 ## Repositories
 
-- **income-classification**: World Bank income groups by economy, actual from 1987 and projected to 2050. Data behind *The Moving Escalator*.
+- **Posts**: All charts, data and builds shown in the posts are available here. 
 
 ## Licence
 
