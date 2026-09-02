@@ -12,6 +12,3 @@ Maintained by Philip Schellekens.
 
 Contents are CC BY 4.0 unless a repository states otherwise. Source data carry the terms of use of the originating institution.
 
----
-
-Philip Schellekens writes in a personal capacity. Views expressed are his own and do not represent UNDP, the United Nations, or any other institution with which he is or has been affiliated.
