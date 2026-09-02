@@ -6,7 +6,7 @@ Maintained by Philip Schellekens.
 
 ## Repositories
 
-- **Posts**: All charts, data and builds shown in the posts are available here. 
+- [Posts](https://github.com/movingfrontiers/posts): All charts, data and builds shown in the posts are available here. 
 
 ## Licence
 
