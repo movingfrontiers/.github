@@ -19,7 +19,7 @@ The posts are short and built around charts. They cover four themes:
 
 ## Repositories
 
-- [Posts](https://github.com/movingfrontiers/posts): All charts, data and builds shown in the posts are available here. 
+- [Posts](https://github.com/movingfrontiers/posts): All charts, data and builds shown in the posts are available here, in one folder per post named after its date and full title.
 
 ## Licence
 
